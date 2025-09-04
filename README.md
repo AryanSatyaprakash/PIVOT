@@ -80,6 +80,6 @@ python PIVOT.ipynb  # or run it step-by-step in Jupyter/Colab
 
 ## 🤝 Contributors
 
-- Shivam Sharma
+- Aryan Satyaprakash
 
 ---
